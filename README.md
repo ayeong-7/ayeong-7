@@ -1,4 +1,9 @@
-## Hi there 👋
+## Introduction
+안녕하세요. 더 나은 코드를 만들 위해 끊임없이 배우고 있습니다.
+## Interest
+정보 보안과 암호학에 관심이 있습니다.
+## Links
+E-mail - tladkdud0725@gmail.com
 
 <!--
 **ayeong-7/ayeong-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
